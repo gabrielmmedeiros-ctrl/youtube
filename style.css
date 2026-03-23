@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background: #0f0f0f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #222;
+}
+
+.header input {
+  width: 40%;
+  padding: 8px;
+  background: #121212;
+  border: 1px solid #333;
+  color: white;
+}
+
+.menu-btn {
+  cursor: pointer;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 60px;
+  width: 220px;
+  height: 100%;
+  padding: 20px;
+  border-right: 1px solid #222;
+}
+
+.sidebar p {
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+/* CATEGORIAS */
+.categories {
+  position: fixed;
+  top: 60px;
+  left: 220px;
+  right: 0;
+  display: flex;
+  gap: 10px;
+  padding: 10px 20px;
+  background: #0f0f0f;
+  border-bottom: 1px solid #222;
+  overflow-x: auto;
+}
+
+.categories span {
+  padding: 6px 12px;
+  background: #222;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.categories .active {
+  background: white;
+  color: black;
+}
+
+/* GRID */
+.videos {
+  margin-top: 120px;
+  margin-left: 220px;
+  padding: 20px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.video-card {
+  cursor: pointer;
+}
+
+.thumb {
+  position: relative;
+}
+
+.thumb img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.video-card:hover img {
+  transform: scale(1.05);
+}
+
+.time {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: black;
+  padding: 2px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* INFO */
+.video-info {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.video-info h3 {
+  font-size: 15px;
+}
+
+.video-info p {
+  font-size: 13px;
+  color: #aaa;
+}
